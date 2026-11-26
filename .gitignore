@@ -1,0 +1,22 @@
+# Compiled output - deliberately NOT published. Build it yourself (see README).
+*.dll
+*.o
+*.obj
+*.lib
+*.exp
+*.pdb
+
+# Everything in build/ except the skybox images
+build/*
+!build/skyboxes/
+
+# Local logs and game data dumps
+*.log
+dump.txt
+
+# Editor / OS clutter
+.vscode/
+.vs/
+.claude/
+Thumbs.db
+desktop.ini
